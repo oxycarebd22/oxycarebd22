@@ -1,118 +1,76 @@
-::: {align="center"}
-```{=html}
-<!-- Replace this banner with a custom SVG/banner later if desired. -->
-```
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=210&section=header&text=Habib&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Application%20Security%20%7C%20AI%20Engineering&descAlignY=60&descSize=16" width="100%" alt="Habib profile banner" />`{=html}
+<div align="center">
 
-`<a href="https://git.io/typing-svg">`{=html}
-`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+useful+software;Exploring+Application+Security;Learning+AI+Engineering+and+Automation" alt="Typing introduction" />`{=html}
-`</a>`{=html}
+# Hi, I'm Habib 👋
 
-```{=html}
-<p>
-```
-`<a href="https://hasib.live/">`{=html}`<img src="https://img.shields.io/badge/Website-hasib.live-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />`{=html}`</a>`{=html}
-`<a href="mailto:helpyard@hotmail.com">`{=html}`<img src="https://img.shields.io/badge/Email-Contact%20Me-0F172A?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />`{=html}`</a>`{=html}
-`<a href="https://www.facebook.com/helpyard/">`{=html}`<img src="https://img.shields.io/badge/Facebook-Connect-0F172A?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />`{=html}`</a>`{=html}
-```{=html}
-</p>
-```
-:::
+### Software Development · Application Security · AI Engineering
 
-------------------------------------------------------------------------
+Building practical software, exploring secure engineering, and learning to create useful AI-powered systems.
 
-## 👋 About Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-hasib.live-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hasib.live/)
+[![GitHub](https://img.shields.io/badge/GitHub-oxycarebd22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oxycarebd22)
+[![Email](https://img.shields.io/badge/Email-Contact-0A66C2?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:helpyard@hotmail.com)
 
-I'm **Habib**, a CSE graduate from Bangladesh interested in building
-reliable software and understanding how to secure it. I enjoy learning
-through practical projects, exploring modern development tools, and
-documenting what I discover.
+</div>
 
--   💻 Interested in backend and full-stack software development.
--   🔐 Exploring application security, web security, and defensive
-    security practices.
--   🤖 Learning about LLMs, RAG, AI agents, MCP, and workflow
-    automation.
--   🌱 Focused on improving through hands-on projects and continuous
-    learning.
+---
 
-## 🧰 Tech Stack & Areas of Interest
+## About Me
 
-### Languages
+I'm Habib, a Computer Science and Engineering graduate from Bangladesh. I'm interested in building reliable applications, understanding how software can fail, and applying secure engineering practices throughout the development lifecycle.
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />`{=html}
-`<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />`{=html}
-`<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />`{=html}
-`<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />`{=html}
-```{=html}
-</p>
-```
-### Frameworks & Development
+My current learning and project interests include:
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />`{=html}
-`<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />`{=html}
-`<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />`{=html}
-`<img src="https://img.shields.io/badge/REST%20APIs-475569?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />`{=html}
-```{=html}
-</p>
-```
-### Security, AI & Automation
+- **Software Engineering:** backend development, full-stack applications, REST APIs, and database design.
+- **Application Security:** web security, secure coding, vulnerability assessment, and defensive security.
+- **AI Engineering:** Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI agents, and Model Context Protocol (MCP).
+- **Automation:** workflow design, API integrations, and practical developer tooling.
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Application%20Security-B91C1C?style=for-the-badge&logo=owasp&logoColor=white" alt="Application Security" />`{=html}
-`<img src="https://img.shields.io/badge/Web%20Security-7F1D1D?style=for-the-badge&logo=owasp&logoColor=white" alt="Web Security" />`{=html}
-`<img src="https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge&logo=openai&logoColor=white" alt="LLMs" />`{=html}
-`<img src="https://img.shields.io/badge/RAG-4338CA?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG" />`{=html}
-`<img src="https://img.shields.io/badge/AI%20Agents-4C1D95?style=for-the-badge&logo=probot&logoColor=white" alt="AI Agents" />`{=html}
-`<img src="https://img.shields.io/badge/MCP-334155?style=for-the-badge&logo= modelcontextprotocol&logoColor=white" alt="MCP" />`{=html}
-```{=html}
-</p>
-```
-## 🚀 Featured Projects
+I value clear documentation, maintainable code, responsible security research, and learning through hands-on projects.
 
-> Project highlights will be added after reviewing your public
-> repositories. This keeps the profile accurate and avoids showcasing
-> placeholder or unverified work.
+## Technical Interests
 
-```{=html}
-<!-- Add verified projects here using this format:
-- [Repository Name](https://github.com/oxycarebd22/REPOSITORY) — What it does, the problem it solves, and the technologies used.
--->
-```
-## 📊 GitHub Overview
+| Area | Technologies and concepts |
+|---|---|
+| Programming | Python, PHP, JavaScript, SQL |
+| Backend | FastAPI, REST APIs |
+| Frontend | React, Next.js |
+| Databases | SQL, relational database concepts |
+| Security | Application Security, Web Security, Secure Coding |
+| AI | LLMs, RAG, AI Agents, MCP |
+| Engineering | Git, GitHub, API Integration, Automation |
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=oxycarebd22&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Habib's GitHub statistics" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxycarebd22&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />`{=html}
-:::
+> This section describes my technical interests and working areas; it is not a claim of professional-level expertise in every listed technology.
 
-::: {align="center"}
-`<img src="https://streak-stats.demolab.com?user=oxycarebd22&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />`{=html}
-:::
+## What I'm Working Toward
 
-## 🤝 Connect With Me
+- Developing well-structured backend and full-stack applications.
+- Improving application security knowledge through authorized labs and defensive testing.
+- Building practical AI and automation projects.
+- Writing useful documentation and sharing reproducible project work.
 
-```{=html}
-<p>
-```
-`<a href="https://hasib.live/">`{=html}`<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />`{=html}`</a>`{=html}
-`<a href="mailto:helpyard@hotmail.com">`{=html}`<img src="https://img.shields.io/badge/Email-helpyard%40hotmail.com-0F172A?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email Habib" />`{=html}`</a>`{=html}
-`<a href="https://www.facebook.com/helpyard/">`{=html}`<img src="https://img.shields.io/badge/Facebook-helpyard-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook profile" />`{=html}`</a>`{=html}
-```{=html}
-</p>
-```
+## Projects
 
-------------------------------------------------------------------------
+My public repositories are not currently visible on this GitHub account. I’ll add selected projects here after confirming their repository links, descriptions, and technology stacks.
 
-::: {align="center"}
-`<sub>`{=html}Thanks for visiting my profile. I'm always learning,
-building, and improving.`</sub>`{=html}
-:::
+When adding a project, I’ll include:
+- The problem it solves.
+- The main features and architecture.
+- The technologies actually used.
+- Setup instructions, screenshots, and a working demo when available.
+
+**Browse repositories:** [github.com/oxycarebd22?tab=repositories](https://github.com/oxycarebd22?tab=repositories)
+
+## Connect
+
+- **Portfolio:** [https://hasib.live/](https://hasib.live/)
+- **GitHub:** [https://github.com/oxycarebd22](https://github.com/oxycarebd22)
+- **Email:** [helpyard@hotmail.com](mailto:helpyard@hotmail.com)
+- **Facebook:** [HelpYard](https://www.facebook.com/helpyard/)
+
+---
+
+<div align="center">
+
+*Thanks for visiting. I'm continuously learning, building, and improving.*
+
+</div>
